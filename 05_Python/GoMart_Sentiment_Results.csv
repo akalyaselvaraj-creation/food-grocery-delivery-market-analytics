@@ -1,0 +1,101 @@
+Platform,Review_Text,Rating,VADER_Compound,VADER_Sentiment,TextBlob_Polarity,TextBlob_Subjectivity,TextBlob_Sentiment,Combined_Score,Combined_Sentiment
+Swiggy,Food arrived hot and fresh within 30 minutes. Great experience!,5,0.7712,Positive,0.5166666666666667,0.7000000000000001,Positive,0.6439333333333334,Positive
+Swiggy,Delivery was late by 45 minutes. Food was cold when it arrived.,1,0.0,Neutral,-0.44999999999999996,0.8,Negative,-0.22499999999999998,Negative
+Swiggy,Amazing variety of restaurants. Love the Instamart feature too!,5,0.8516,Positive,0.6125,0.75,Positive,0.7320500000000001,Positive
+Swiggy,Hidden charges everywhere. Platform fee plus delivery fee is too much.,2,-0.2732,Negative,0.016666666666666677,0.26666666666666666,Neutral,-0.12826666666666667,Negative
+Swiggy,Best food delivery app. Always reliable and fast tracking.,5,0.6369,Positive,0.6,0.44999999999999996,Positive,0.6184499999999999,Positive
+Swiggy,Order got cancelled after waiting 30 minutes. No proper refund.,1,-0.4939,Negative,0.0,0.1,Neutral,-0.24695,Negative
+Swiggy,Swiggy One subscription is totally worth it. Free delivery saves money!,5,0.7226,Positive,0.4,0.45,Positive,0.5613,Positive
+Swiggy,App crashes frequently during peak hours. Very frustrating.,2,-0.4927,Negative,-0.21000000000000002,0.65,Negative,-0.35135000000000005,Negative
+Swiggy,Fresh groceries delivered in 15 minutes via Instamart. Impressed!,5,0.69,Positive,0.65,0.75,Positive,0.6699999999999999,Positive
+Swiggy,Wrong order delivered. Customer support took 2 days to respond.,1,-0.1027,Negative,-0.5,0.9,Negative,-0.30135,Negative
+Swiggy,Great discounts and offers. Makes ordering affordable.,4,0.6249,Positive,0.45,0.375,Positive,0.53745,Positive
+Swiggy,Delivery partner was rude and unprofessional behavior.,2,-0.743,Negative,-0.3,0.6,Negative,-0.5215,Negative
+Swiggy,Easy to use interface. Even my grandmother can order food.,5,0.4404,Positive,0.43333333333333335,0.8333333333333334,Positive,0.4368666666666667,Positive
+Swiggy,Surge pricing during rain is absolutely ridiculous and unfair.,1,-0.7316,Negative,-0.41666666666666663,1.0,Negative,-0.5741333333333334,Negative
+Swiggy,Quick commerce is game changer. Milk and bread in 10 minutes!,5,0.0,Neutral,-0.08333333333333334,0.45,Neutral,-0.04166666666666667,Neutral
+Swiggy,Refund process is painfully slow. Still waiting after one week.,1,-0.5267,Negative,-0.30000000000000004,0.39999999999999997,Negative,-0.41335,Negative
+Swiggy,Excellent packaging. Food quality maintained perfectly.,5,0.836,Positive,1.0,1.0,Positive,0.9179999999999999,Positive
+Swiggy,Small order fee of 30 rupees for orders below 99 is annoying.,2,-0.4019,Negative,-0.525,0.65,Negative,-0.46345000000000003,Negative
+Swiggy,Live tracking feature is very accurate and helpful.,4,0.4703,Positive,0.32818181818181824,0.6616666666666666,Positive,0.39924090909090915,Positive
+Swiggy,Restaurant was closed but app still showed it open. Wasted time.,1,-0.6486,Negative,-0.10000000000000002,0.19999999999999998,Negative,-0.37429999999999997,Negative
+Zomato,Zomato Gold membership gives great dining discounts. Love it!,5,0.8622,Positive,0.7125,0.675,Positive,0.78735,Positive
+Zomato,Delivery took over one hour. Food was completely cold and stale.,1,0.0,Neutral,-0.55,0.75,Negative,-0.275,Negative
+Zomato,Best app for discovering new restaurants and cuisines nearby.,5,0.6369,Positive,0.5681818181818181,0.37727272727272726,Positive,0.6025409090909091,Positive
+Zomato,Platform fee keeps increasing every month. Very expensive now.,1,0.0,Neutral,-0.65,0.9099999999999999,Negative,-0.325,Negative
+Zomato,Excellent cashback offers. Got 40 percent off on my order.,5,0.5719,Positive,0.55,0.5,Positive,0.5609500000000001,Positive
+Zomato,Food was spilled inside the bag. Horrible packaging quality.,1,-0.5423,Negative,-1.0,1.0,Negative,-0.77115,Negative
+Zomato,Wide range of restaurants available. More options than competitors.,4,0.0,Neutral,0.26666666666666666,0.43333333333333335,Positive,0.13333333333333333,Positive
+Zomato,Delivery boy ate from my food. Seal was broken when received.,1,-0.4767,Negative,-0.4,0.4,Negative,-0.43835,Negative
+Zomato,Quick and efficient delivery during normal hours. Satisfied.,4,0.6808,Positive,0.3277777777777778,0.7166666666666667,Positive,0.5042888888888889,Positive
+Zomato,Charged extra delivery fee without showing it beforehand. Hidden charges!,2,-0.4926,Negative,-0.10416666666666666,0.21666666666666667,Negative,-0.29838333333333333,Negative
+Zomato,Food quality from restaurants on Zomato is consistently good.,4,0.4404,Positive,0.7,0.6000000000000001,Positive,0.5702,Positive
+Zomato,App keeps sending too many notifications. Very irritating spam.,2,-0.7245,Negative,-0.010000000000000009,0.75,Neutral,-0.36725,Negative
+Zomato,Great restaurant reviews and photos help in choosing where to order.,5,0.7783,Positive,0.8,0.75,Positive,0.78915,Positive
+Zomato,Order marked delivered but never received. No refund given.,1,0.3252,Positive,0.1,0.6,Neutral,0.2126,Positive
+Zomato,Zomato Pro is good value. Free delivery on most orders.,4,0.8225,Positive,0.5333333333333333,0.6333333333333334,Positive,0.6779166666666667,Positive
+Zomato,Worst customer support. Chatbot gives useless replies every time.,1,-0.6369,Negative,-0.75,0.6,Negative,-0.69345,Negative
+Zomato,Good variety of healthy food options and diet meals available.,4,0.6808,Positive,0.5333333333333333,0.5,Positive,0.6070666666666666,Positive
+Zomato,Surge fee during weekends makes it unaffordable for students.,2,0.0,Neutral,0.0,0.0,Neutral,0.0,Neutral
+Zomato,Rating system helps find best restaurants easily and quickly.,4,0.8481,Positive,0.5888888888888889,0.5444444444444444,Positive,0.7184944444444444,Positive
+Zomato,Delivery partner took wrong route. Food arrived after one hour late.,1,-0.4767,Negative,-0.4,0.75,Negative,-0.43835,Negative
+Blinkit,Groceries delivered in 8 minutes! Fastest service ever experienced.,5,0.0,Neutral,0.8,0.9,Positive,0.4,Positive
+Blinkit,Many items were missing from my order. Very disappointing experience.,1,-0.6901,Negative,-0.16,0.48666666666666664,Negative,-0.42505000000000004,Negative
+Blinkit,Fresh fruits and vegetables quality is excellent. Better than local market.,5,0.836,Positive,0.45,0.5,Positive,0.643,Positive
+Blinkit,Prices are higher compared to local shops. Not budget friendly.,2,-0.3875,Negative,0.20833333333333334,0.3333333333333333,Positive,-0.08958333333333333,Negative
+Blinkit,Amazing range of products. From groceries to electronics in minutes!,5,0.6239,Positive,0.7500000000000001,0.9,Positive,0.6869500000000001,Positive
+Blinkit,Expired product delivered. Very dangerous and careless behavior.,1,-0.7316,Negative,-0.64,0.95,Negative,-0.6858,Negative
+Blinkit,Dark store concept works perfectly. Everything is always in stock.,5,0.6369,Positive,0.425,0.7,Positive,0.53095,Positive
+Blinkit,Delivery charges are high for small orders under 99 rupees.,2,-0.2732,Negative,-0.045,0.47000000000000003,Neutral,-0.1591,Negative
+Blinkit,Medicine delivery in 10 minutes saved me during emergency. Lifesaver!,5,0.6476,Positive,0.0,0.0,Neutral,0.3238,Positive
+Blinkit,Out of stock issues are frequent. Shows available but not delivered.,2,0.0,Neutral,0.25,0.35,Positive,0.125,Positive
+Blinkit,Print store and gift wrapping services are unique and useful.,4,0.7003,Positive,0.3375,0.5,Positive,0.5189,Positive
+Blinkit,Packaging was damaged. Milk packet was leaking inside the bag.,1,-0.4404,Negative,0.0,0.0,Neutral,-0.2202,Negative
+Blinkit,Best alternative to supermarket visits. Saves so much time daily.,5,0.6369,Positive,0.39999999999999997,0.16666666666666666,Positive,0.51845,Positive
+Blinkit,Limited brands available compared to BigBasket. Need more variety.,2,-0.2263,Negative,0.2761904761904762,0.34761904761904766,Positive,0.024945238095238104,Neutral
+Blinkit,Night delivery option is great for late working professionals.,4,0.6249,Positive,0.25,0.675,Positive,0.43745,Positive
+Blinkit,Vegetables were not fresh. Already wilting when delivered to me.,1,-0.2411,Negative,-0.15,0.5,Negative,-0.19555,Negative
+Blinkit,Consistent 10 minute delivery promise is actually met. Reliable!,5,0.3802,Positive,0.125,0.175,Positive,0.2526,Positive
+Blinkit,Higher MRP than local stores. Charging premium for convenience.,2,0.0,Neutral,0.125,0.25,Positive,0.0625,Positive
+Blinkit,Easy returns policy. Refund processed immediately without questions.,5,0.4404,Positive,0.43333333333333335,0.8333333333333334,Positive,0.4368666666666667,Positive
+Blinkit,Some items had short expiry dates. Almost about to expire soon.,2,0.0,Neutral,0.0,0.3,Neutral,0.0,Neutral
+Zepto,Incredible speed! Order delivered in exactly 7 minutes. Mind blown!,5,0.0,Neutral,0.65625,0.575,Positive,0.328125,Positive
+Zepto,Service not available in my city. Only works in metros sadly.,2,-0.4215,Negative,-0.2333333333333333,0.7999999999999999,Negative,-0.32741666666666663,Negative
+Zepto,Packaging quality is best in industry. Everything arrives perfect.,5,0.836,Positive,1.0,0.65,Positive,0.9179999999999999,Positive
+Zepto,Very limited product range compared to other platforms. Need more.,2,-0.2944,Negative,0.09404761904761905,0.3535714285714286,Neutral,-0.10017619047619047,Negative
+Zepto,Fastest grocery delivery I have ever experienced. Revolutionary!,5,0.0,Neutral,1.0,0.9,Positive,0.5,Positive
+Zepto,Prices are overpriced compared to local market rates. Too expensive.,2,0.0,Neutral,-0.25,0.35,Negative,-0.125,Negative
+Zepto,Zepto Cafe food items are fresh and tasty. Good quality meals.,4,0.6369,Positive,0.5,0.55,Positive,0.56845,Positive
+Zepto,App crashes when trying to apply coupon codes. Very buggy.,1,0.0,Neutral,0.2,0.3,Positive,0.1,Positive
+Zepto,Fresh bakery items delivered warm. Like having a bakery next door!,5,0.7177,Positive,0.3,0.3666666666666667,Positive,0.50885,Positive
+Zepto,Not available in tier 2 cities. Need to expand beyond metros.,2,0.3182,Positive,-0.2,0.4,Negative,0.059099999999999986,Positive
+Zepto,Best user interface among all delivery apps. Clean and simple.,5,0.7845,Positive,0.45555555555555555,0.4523809523809524,Positive,0.6200277777777777,Positive
+Zepto,Limited delivery radius. My area is just 500 meters out of range.,2,-0.2263,Negative,-0.07142857142857142,0.14285714285714285,Neutral,-0.14886428571428573,Negative
+Zepto,Quality of fruits is consistently premium grade. Always fresh!,5,0.3802,Positive,0.3125,0.375,Positive,0.34635,Positive
+Zepto,Minimum order value is too high. Cannot order just one item.,2,0.34,Positive,0.16,0.54,Positive,0.25,Positive
+Zepto,Delivery partners are very polite and professional always.,5,0.0,Neutral,0.15000000000000002,0.2,Positive,0.07500000000000001,Positive
+Zepto,No Cash on Delivery option available. Only online payment.,2,-0.296,Negative,0.2,0.7,Positive,-0.04799999999999999,Neutral
+Zepto,10 minute delivery is not just marketing. They actually deliver!,5,0.0,Neutral,0.0,0.1,Neutral,0.0,Neutral
+Zepto,Product images dont match actual items received. Misleading.,2,-0.4019,Negative,0.0,0.1,Neutral,-0.20095,Negative
+Zepto,Great for emergency purchases when you need something urgently.,4,0.3612,Positive,0.8,0.75,Positive,0.5806,Positive
+Zepto,Subscription plan is not worth the money. Barely any savings.,2,-0.1695,Negative,-0.049999999999999996,0.1,Neutral,-0.10975,Negative
+BigBasket,Widest range of organic products available anywhere online.,5,0.0,Neutral,0.4,0.4,Positive,0.2,Positive
+BigBasket,Delivery is very slow. Took 3 hours for scheduled slot delivery.,1,0.0,Neutral,-0.39000000000000007,0.52,Negative,-0.19500000000000003,Negative
+BigBasket,Best quality products. Never received damaged items from BigBasket.,5,0.7654,Positive,1.0,0.3,Positive,0.8827,Positive
+BigBasket,Delivery slots are always full. Cannot get preferred time slot.,2,0.0,Neutral,0.35,0.55,Positive,0.175,Positive
+BigBasket,BB Star membership saves a lot of money on regular groceries.,5,0.0,Neutral,0.0,0.07692307692307693,Neutral,0.0,Neutral
+BigBasket,App is laggy and slow. Takes forever to load product pages.,2,0.0,Neutral,-0.30000000000000004,0.39999999999999997,Negative,-0.15000000000000002,Negative
+BigBasket,Most reliable for monthly grocery shopping. Consistent quality.,4,0.0,Neutral,0.375,0.375,Positive,0.1875,Positive
+BigBasket,No quick delivery option. Minimum 2 hour wait is too long.,1,-0.296,Negative,-0.10833333333333334,0.45,Negative,-0.20216666666666666,Negative
+BigBasket,Exclusive private label products are great quality and affordable.,5,0.6808,Positive,0.4,0.5625,Positive,0.5404,Positive
+BigBasket,Delivery boy left package outside without calling. Items damaged.,1,0.3412,Positive,0.0,0.025,Neutral,0.1706,Positive
+BigBasket,Widest range of 20000 plus products. Everything in one place.,5,0.0,Neutral,0.0,0.0,Neutral,0.0,Neutral
+BigBasket,Interface is outdated and cluttered. Needs modern redesign badly.,2,-0.4767,Negative,-0.3,0.5333333333333333,Negative,-0.38835,Negative
+BigBasket,Fresh meat and seafood quality is consistently excellent.,5,0.7184,Positive,0.65,0.75,Positive,0.6842,Positive
+BigBasket,Delayed delivery by 4 hours beyond the scheduled slot time.,1,-0.2263,Negative,0.0,0.0,Neutral,-0.11315,Negative
+BigBasket,Great for bulk buying. Discounts increase with higher quantities.,4,0.7506,Positive,0.525,0.625,Positive,0.6378,Positive
+BigBasket,Vegetables arrived wilted and not fresh. Very poor quality.,1,0.2044,Positive,-0.335,0.64,Negative,-0.06530000000000001,Negative
+BigBasket,Tata backing gives confidence in product quality and safety.,4,0.7351,Positive,0.0,0.0,Neutral,0.36755,Positive
+BigBasket,No 10 minute delivery like competitors. Feels outdated now.,2,0.0772,Positive,-0.4000000000000001,0.6333333333333334,Negative,-0.16140000000000004,Negative
+BigBasket,Subscription saves genuinely on daily essentials and groceries.,4,0.0,Neutral,0.0,0.0,Neutral,0.0,Neutral
+BigBasket,Customer support response time is very slow. Takes days to resolve.,2,0.6486,Positive,-0.39000000000000007,0.52,Negative,0.12929999999999994,Positive

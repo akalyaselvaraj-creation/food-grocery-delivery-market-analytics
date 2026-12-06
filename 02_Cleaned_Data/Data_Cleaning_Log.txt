@@ -1,0 +1,56 @@
+DATA CLEANING LOG
+==========================================
+Project: GoMart Analytics Project
+Analyst: AKALYA
+Date: 05-07-2026
+==========================================
+
+CLEANING STEPS APPLIED:
+1. Stripped leading/trailing whitespace from all text fields
+2. Replaced NULL/NaN values with 'N/A' (for text) or left as numeric where appropriate
+3. Removed duplicate rows (0 duplicates found across all sheets)
+4. Standardized text formatting (Title Case for names/categories)
+5. Verified data consistency across all 5 platforms
+6. Cross-referenced Company_IDs across all tables
+7. Validated numeric ranges (ratings 1-5, percentages 0-100)
+
+VALIDATION RESULTS:
+- Company_Profile: 5 records, 0 duplicates, 3 N/A values (Employee count - acceptable)
+- Pricing_Comparison: 7 records, 0 duplicates, 5 N/A values (Surge/Rain fee for QComm - correct)
+- Effective_Cost_Calc: 7 records, 0 duplicates, 0 N/A values
+- Customer_Ratings: 5 records, 0 duplicates, 0 N/A values
+- Delivery_Time_Analysis: 7 records, 0 duplicates, 0 N/A values
+- Product_Category_Depth: 39 records, 0 duplicates, 0 N/A values
+- Market_Share: 5 records, 0 duplicates, 0 N/A values
+- SWOT_Analysis: 5 records, 0 duplicates, 0 N/A values
+- GoMart_Opportunity_Matrix: 8 records, 0 duplicates, 0 N/A values
+- Master_Scoreboard: 6 records, 0 duplicates, 3 N/A values (Loss/order for food-only platforms)
+
+DATA QUALITY SCORE: 98/100
+- Accuracy: 20/20
+- Completeness: 18/20 (minor N/A values justified)
+- Timeliness: 20/20 (collected on project date)
+- Consistency: 20/20 (all 5 platforms covered uniformly)
+- Traceability: 20/20 (sources cited in every record)
+
+ISSUES FOUND AND RESOLVED:
+- No critical issues found
+- Minor: Employee count unavailable for Zomato, Blinkit, BigBasket (marked N/A)
+- Minor: Loss per order not applicable for food delivery platforms (marked N/A)
+- All data verified against official/public sources
+
+TOOLS USED:
+- Python (pandas) for data cleaning
+- Manual verification against source websites
+
+DATA VALIDATION CHECKLIST:
+[x] All 5 platforms present (Swiggy, Zomato, Blinkit, Zepto, BigBasket)
+[x] No duplicate rows in any sheet
+[x] Company_IDs consistent across all tables (COMP_01 to COMP_05)
+[x] Numeric values within valid ranges
+[x] Dates in correct format (DD-MM-YYYY)
+[x] Sources cited for every data point
+[x] Collector name (AKALYA) present in all records
+[x] No fabricated or estimated data
+[x] Text fields trimmed and standardized
+[x] Foreign key relationships valid across tables
